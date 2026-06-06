@@ -53,3 +53,20 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+
+# === PlatformIO and VS Code Additions ===
+# Build outputs and temporary frameworks
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code specific files
+.vscode/.browse.VC.db
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+
+# Local configuration and state
+.clang_complete
+.gcc-flags.json
